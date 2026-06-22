@@ -10,24 +10,25 @@ I’m an **Applied ML Engineer** focused on **Search/Relevance** and **LLM syste
 ---
 
 ## ⭐ Featured
-### Semantic Caching for LLM APIs
-A production-style semantic caching service to reduce **latency** and **cost** using similarity-thresholded cache hits, backed by scenario tests and load testing.
+### ArXiv Research Agent
+An end-to-end agentic RAG system over ML/NLP arXiv papers — hybrid BM25 + dense retrieval with RRF fusion via Qdrant, a LangGraph ReAct agent with multi-turn memory, a custom MCP server, and a RAGAS evaluation harness. Deployed on AWS EC2 with GitHub Actions CI/CD.
 
-➡️ Repo: https://github.com/sagardevesh/semantic-caching
+➡️ Repo: https://github.com/sagardevesh/arxiv-research-agent
 
 ---
 
-## What I work on
-- **Trademark similarity/search**: semantic embeddings + lexical/phonetic signals + vector databases; deployable services and evaluation.
-- **LLM tooling & quality**: evaluation rubrics, calibration, gold sets, failure-mode analysis, prompt/guideline iteration.
+## What I worked on
+- **Agentic retrieval systems**: LangGraph ReAct agents, hybrid BM25 + dense retrieval, RRF fusion, vector DBs (Qdrant), multi-turn memory, MCP server integration.
+Trademark similarity/search: semantic embeddings + lexical/phonetic signals + deployable services and evaluation.
+- **LLM tooling & quality**: evaluation rubrics (RAGAS, nDCG, precision@k/recall@k), gold sets, failure-mode analysis, prompt/guideline iteration.
 - **Multimodal LLMs**: dataset tooling + training/ablations + error analysis for VQA.
 
 ---
 
 ## Tech I use
-**LLM / Search:** embeddings, retrieval & ranking, vector DBs (Qdrant/Weaviate/Redis), vLLM, LangChain, eval (precision@k/recall@k/nDCG)  
-**ML Engineering:** Python, PyTorch, FastAPI, Docker, Git, Linux, testing/CI  
-**Data:** SQL, PostgreSQL, pipelines, dashboards (Tableau), AWS basics
+**LLM / Search:** embeddings, retrieval & ranking, vector DBs (Qdrant/Weaviate/Redis), LangGraph, LangChain, vLLM, MCP, eval (RAGAS, precision@k/recall@k/nDCG)
+**ML Engineering:** Python, PyTorch, FastAPI, Docker, Git, Linux, GitHub Actions CI/CD, AWS EC2
+**Data:** SQL, PostgreSQL, pipelines, dashboards (Tableau)
 
 ---
 
